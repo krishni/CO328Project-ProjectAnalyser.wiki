@@ -1,5 +1,6 @@
 # ProjectAnalyser
 
+## A dashboard implementation to statistically analyse details
 
 Project Analyser is a analysing tool which uses NodeJS technology. It uses DevOP practises. 
 It displays Number of release, Release Frequency, code quality, Defects etc.
